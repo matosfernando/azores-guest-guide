@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Azores Guest Guide — A welcome book your guests actually open</title>
+<meta name="description" content="Azores Guest Guide is a digital welcome book for short-term rentals in the Azores: house rules, local guide, map, weather and Garajau AI concierge, shared by secure link or QR code in five languages.">
+<style>
+:root{--navy:#0E2A3F;--brand:#1A4763;--lava:#E25A2B;--lava2:#C44820;--foam:#F6F2EC;--paper:#FBF9F5;--sand:#EAE2D2;--border:#E8E4DE;--muted:#6B645E;--body:#3A3530;--hyd:#6B7FBF}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Helvetica,Arial,sans-serif;background:var(--foam);color:var(--navy)}
+a{color:inherit}.wrap{max-width:1152px;margin:0 auto;padding:0 24px}
+header{background:#fff;border-bottom:1px solid var(--border);position:sticky;top:0;z-index:10}
+.nav{height:64px;display:flex;align-items:center;justify-content:space-between}
+.logo{display:flex;align-items:center;gap:10px;text-decoration:none;font-size:19px;letter-spacing:-.02em}.logo b{font-weight:800}
+.lang button{border:1px solid var(--border);background:#fff;border-radius:999px;padding:7px 13px;font-weight:700;cursor:pointer;color:var(--muted)}
+.lang button.on{background:var(--navy);color:#fff;border-color:var(--navy)}
+.hero{background:var(--navy);position:relative;overflow:hidden;text-align:center;padding:96px 0 104px}
+.hero:before,.hero:after{content:"";position:absolute;border-radius:50%;filter:blur(60px);opacity:.16}
+.hero:before{width:384px;height:384px;background:var(--lava);top:-96px;right:-96px}.hero:after{width:320px;height:320px;background:var(--hyd);bottom:-96px;left:-96px}
+.hero .wrap{position:relative;z-index:1}
+.badge{color:var(--lava);text-transform:uppercase;letter-spacing:.18em;font-size:12px;font-weight:800}
+h1{color:#f1f5f9;font-size:clamp(38px,6vw,60px);line-height:1.08;letter-spacing:-.02em;margin:18px auto 22px;max-width:820px}
+.lead{color:#aebfca;font-size:clamp(17px,2.4vw,20px);line-height:1.65;max-width:760px;margin:0 auto 34px}
+.cta{display:flex;gap:12px;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;text-decoration:none;font-weight:700;border-radius:999px;padding:14px 28px}
+.btn-lava{background:var(--lava);color:#fff}.btn-lava:hover{background:var(--lava2)}
+.btn-ghost{border:1px solid rgba(255,255,255,.28);color:#fff}
+.free{color:#7f96a5;font-size:14px;margin-top:24px}
+section{padding:80px 0}.eyebrow{text-align:center;color:var(--muted);text-transform:uppercase;letter-spacing:.18em;font-size:12px;font-weight:800}
+h2{text-align:center;font-size:clamp(30px,4vw,40px);letter-spacing:-.02em;margin:12px 0 14px}
+.sub{text-align:center;color:var(--muted);line-height:1.65;max-width:720px;margin:0 auto 44px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));gap:22px}
+.card{background:var(--paper);border:1px solid var(--border);border-radius:20px;padding:26px;box-shadow:0 12px 32px -18px rgba(14,42,63,.22)}
+.icon{width:48px;height:48px;border-radius:14px;display:flex;align-items:center;justify-content:center;font-size:22px;margin-bottom:18px;background:#E1ECF3}
+.card h3{margin:0 0 10px;font-size:20px}.card p{margin:0;color:var(--body);line-height:1.65}
+.card ul{margin:14px 0 0;padding-left:18px;color:var(--body);line-height:1.7}
+.steps{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:30px;text-align:center}
+.num{width:64px;height:64px;border-radius:50%;background:var(--navy);color:#fff;font-size:25px;font-weight:800;display:flex;align-items:center;justify-content:center;margin:0 auto 18px}
+.steps p{color:var(--body);line-height:1.65}
+.split{display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));gap:22px}
+.note{background:#fff;border:1px solid var(--border);border-radius:20px;padding:28px}.note h3{margin-top:0}.note p,.note li{color:var(--body);line-height:1.7}
+.band{background:var(--navy);border-radius:24px;text-align:center;color:#fff;padding:56px 28px;margin-bottom:80px}
+.band h2{color:#fff}.band p{color:#c3d2dc;line-height:1.65;max-width:680px;margin:0 auto 28px}
+.btn-white{background:#fff;color:var(--navy)}
+footer{border-top:1px solid var(--border);padding:38px 0;color:var(--muted);font-size:14px}
+.foot{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;align-items:center}
+[data-pt]{display:none}body.pt [data-en]{display:none}body.pt [data-pt]{display:revert}
+@media(max-width:640px){.hero{padding:64px 0 72px}section{padding:56px 0}.logo{font-size:16px}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="#"><svg width="36" height="36" viewBox="0 0 96 96" aria-hidden="true"><path d="M8 64 Q22 28 36 64Z" fill="#0E2A3F" opacity=".35"/><path d="M22 64 Q44 14 66 64Z" fill="#0E2A3F" opacity=".65"/><path d="M44 64 Q62 30 80 64Z" fill="#0E2A3F"/><circle cx="70" cy="28" r="4" fill="#E25A2B"/><path d="M8 70H88" stroke="#0E2A3F" stroke-width="2"/><path d="M8 78Q24 74 40 78T72 78T88 78" fill="none" stroke="#0E2A3F" stroke-opacity=".45"/></svg><span><b>Azores</b> Guest Guide</span></a>
+<div class="lang"><button id="en" class="on" onclick="setLang('en')">EN</button> <button id="pt" onclick="setLang('pt')">PT</button></div>
+</div></header>
+
+<div class="hero"><div class="wrap">
+<span class="badge" data-en>Digital Guest Experience · Relaunching soon</span><span class="badge" data-pt>Guia Digital para Hóspedes · Relaunchamento em breve</span>
+<h1 data-en>A welcome book your guests actually open.</h1><h1 data-pt>Um guia de boas-vindas que os hóspedes realmente abrem.</h1>
+<p class="lead" data-en>Azores Guest Guide is the digital guide for short-term rentals in the Azores. Owners create a professional guide for each property; guests open it instantly from a secure link or QR code — no account, no password, no app to install.</p>
+<p class="lead" data-pt>O Azores Guest Guide é o guia digital para alojamentos locais nos Açores. Os proprietários criam um guia profissional para cada propriedade; os hóspedes abrem-no instantaneamente através de um link seguro ou código QR — sem conta, sem palavra-passe, sem instalar aplicações.</p>
+<div class="cta"><a class="btn btn-lava" href="mailto:hello@azoresguestguide.com"><span data-en>Contact us</span><span data-pt>Contacte-nos</span></a><a class="btn btn-ghost" href="#features"><span data-en>Explore the features</span><span data-pt>Explorar funcionalidades</span></a></div>
+<p class="free" data-en>Free for property owners · Guests always access for free</p><p class="free" data-pt>Gratuito para proprietários · Hóspedes acedem sempre gratuitamente</p>
+</div></div>
+
+<section id="features"><div class="wrap">
+<div class="eyebrow" data-en>Why owners choose us</div><div class="eyebrow" data-pt>Porque os proprietários nos escolhem</div>
+<h2 data-en>Everything your guests need</h2><h2 data-pt>Tudo o que os seus hóspedes precisam</h2>
+<p class="sub" data-en>One guide replaces the printed folder, the repeated WhatsApp messages and the “where is…?” questions — while presenting your property like a professional hospitality brand.</p>
+<p class="sub" data-pt>Um único guia substitui a pasta impressa, as mensagens repetidas no WhatsApp e as perguntas “onde fica…?” — apresentando a sua propriedade como uma marca profissional de hospitalidade.</p>
+<div class="grid">
+<article class="card"><div class="icon">▦</div><h3 data-en>Centralised management</h3><h3 data-pt>Gestão centralizada</h3><p data-en>Manage every property from one owner dashboard. Update details once and every guest sees the current version immediately.</p><p data-pt>Faça a gestão de todas as propriedades num só painel. Atualize uma vez e todos os hóspedes veem imediatamente a versão atual.</p><ul><li data-en>Property details, photos, rooms and capacity</li><li data-pt>Detalhes, fotografias, quartos e capacidade</li><li data-en>Check-in/check-out, Wi-Fi and house rules</li><li data-pt>Check-in/check-out, Wi-Fi e regras da casa</li><li data-en>Welcome message, contacts and resources</li><li data-pt>Mensagem de boas-vindas, contactos e recursos</li></ul></article>
+<article class="card"><div class="icon">⬡</div><h3 data-en>Secure guest access</h3><h3 data-pt>Acesso seguro para hóspedes</h3><p data-en>Share one secure link per property, or print its QR code for the entrance, fridge or welcome card. Guests need no account or password.</p><p data-pt>Partilhe um link seguro por propriedade ou imprima o código QR para a entrada, frigorífico ou cartão de boas-vindas. Sem conta nem palavra-passe.</p><ul><li data-en>Activate or pause access instantly</li><li data-pt>Ative ou pause o acesso instantaneamente</li><li data-en>Same link works stay after stay</li><li data-pt>O mesmo link funciona em cada estadia</li><li data-en>Private property information stays controlled</li><li data-pt>Informação privada sob o seu controlo</li></ul></article>
+<article class="card"><div class="icon">★</div><h3 data-en>A better guest experience</h3><h3 data-pt>Melhor experiência do hóspede</h3><p data-en>A polished, mobile-first guide helps guests settle in faster, discover more of São Miguel and need less help from you.</p><p data-pt>Um guia profissional pensado para telemóvel ajuda os hóspedes a instalar-se mais depressa, descobrir São Miguel e precisar de menos ajuda.</p><ul><li data-en>Five languages: EN, PT, FR, DE and ES</li><li data-pt>Cinco idiomas: EN, PT, FR, DE e ES</li><li data-en>Local guide, map and 5-day weather</li><li data-pt>Guia local, mapa e meteorologia de 5 dias</li><li data-en>Designed to support better reviews</li><li data-pt>Concebido para apoiar melhores avaliações</li></ul></article>
+</div></div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<div class="eyebrow" data-en>Inside the guide</div><div class="eyebrow" data-pt>Dentro do guia</div>
+<h2 data-en>Built for the Azores, not adapted to them</h2><h2 data-pt>Criado para os Açores, não adaptado aos Açores</h2>
+<div class="grid">
+<article class="card"><div class="icon">⌖</div><h3 data-en>Curated local guide</h3><h3 data-pt>Guia local selecionado</h3><p data-en>Restaurants, cafés, beaches, ocean pools, thermal baths, viewpoints, trails and practical services around the property — presented with photos, categories and map locations so guests can plan real days out.</p><p data-pt>Restaurantes, cafés, praias, piscinas naturais, termas, miradouros, trilhos e serviços práticos perto da propriedade — com fotografias, categorias e localização no mapa.</p></article>
+<article class="card"><div class="icon">☀</div><h3 data-en>Weather &amp; getting around</h3><h3 data-pt>Meteorologia e transportes</h3><p data-en>A five-day forecast for the property location, maps and transport guidance help guests choose the right day for the crater lakes, the coast or a slower morning in town.</p><p data-pt>Previsão de cinco dias para a localização da propriedade, mapas e orientações de transporte ajudam a escolher o dia certo para as lagoas, a costa ou uma manhã tranquila.</p></article>
+<article class="card"><div class="icon">✦</div><h3 data-en>Meet Garajau, the AI concierge</h3><h3 data-pt>Conheça o Garajau, o concierge com IA</h3><p data-en>Garajau answers guest questions using the property guide and curated local information — from Wi-Fi and check-out to where to eat nearby or what to do when the weather changes.</p><p data-pt>O Garajau responde às perguntas dos hóspedes com base no guia da propriedade e em informação local selecionada — do Wi-Fi e check-out a onde comer ou o que fazer quando o tempo muda.</p></article>
+<article class="card"><div class="icon">◐</div><h3 data-en>Your brand, professionally presented</h3><h3 data-pt>A sua marca, apresentada profissionalmente</h3><p data-en>Brand templates, colours and typography let each guide feel like part of the property’s own hospitality identity, not a generic document.</p><p data-pt>Modelos de marca, cores e tipografia fazem cada guia parecer parte da identidade da propriedade, não um documento genérico.</p></article>
+<article class="card"><div class="icon">▤</div><h3 data-en>Printable property PDF</h3><h3 data-pt>PDF imprimível da propriedade</h3><p data-en>Generate a clean printed companion for guests who prefer paper, while the digital guide remains the always-current source.</p><p data-pt>Gere uma versão impressa para hóspedes que preferem papel, mantendo o guia digital como fonte sempre atualizada.</p></article>
+<article class="card"><div class="icon">◎</div><h3 data-en>Events &amp; local discovery</h3><h3 data-pt>Eventos e descoberta local</h3><p data-en>Local listings and events give guests timely reasons to explore beyond the property — and give owners a richer guide without maintaining every detail by hand.</p><p data-pt>Listagens e eventos locais dão aos hóspedes motivos atuais para explorar — e aos proprietários um guia mais rico sem manter cada detalhe manualmente.</p></article>
+</div></div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<div class="eyebrow" data-en>Simple setup</div><div class="eyebrow" data-pt>Configuração simples</div>
+<h2 data-en>How it works for property owners</h2><h2 data-pt>Como funciona para proprietários</h2>
+<div class="steps">
+<div><div class="num">1</div><h3 data-en>Set up your properties</h3><h3 data-pt>Configure as propriedades</h3><p data-en>Add each property, its rules, amenities, Wi-Fi, welcome message and local recommendations through your dashboard.</p><p data-pt>Adicione cada propriedade, regras, comodidades, Wi-Fi, mensagem de boas-vindas e recomendações locais no painel.</p></div>
+<div><div class="num">2</div><h3 data-en>Generate guest links</h3><h3 data-pt>Gere links para hóspedes</h3><p data-en>Create a secure link and QR code for each property. Send it before arrival or print it for the house.</p><p data-pt>Crie um link seguro e código QR para cada propriedade. Envie antes da chegada ou imprima para a casa.</p></div>
+<div><div class="num">3</div><h3 data-en>Delight your guests</h3><h3 data-pt>Encante os hóspedes</h3><p data-en>Guests open a professional guide in their language, find answers themselves and experience the Azores with confidence.</p><p data-pt>Os hóspedes abrem um guia profissional no seu idioma, encontram respostas e vivem os Açores com confiança.</p></div>
+</div></div></section>
+
+<div class="wrap"><div class="band">
+<h2 data-en>Ready to delight your guests?</h2><h2 data-pt>Pronto para encantar os seus hóspedes?</h2>
+<p data-en>Azores Guest Guide is being relaunched. This placeholder keeps our home on the web while the full service returns. For early access or partnership enquiries, write to us.</p>
+<p data-pt>O Azores Guest Guide está a ser relançado. Esta página mantém a nossa presença online enquanto o serviço completo regressa. Para acesso antecipado ou parcerias, escreva-nos.</p>
+<a class="btn btn-white" href="mailto:hello@azoresguestguide.com">hello@azoresguestguide.com</a>
+</div></div>
+
+<footer><div class="wrap foot"><span><b>Azores</b> Guest Guide · São Miguel, Azores</span><span data-en>Digital guides for short-term rentals. Free for owners, free for guests.</span><span data-pt>Guias digitais para alojamento local. Gratuito para proprietários e hóspedes.</span><a href="mailto:hello@azoresguestguide.com">hello@azoresguestguide.com</a></div></footer>
+<script>
+function setLang(l){document.body.classList.toggle('pt',l==='pt');document.documentElement.lang=l;document.getElementById('en').classList.toggle('on',l==='en');document.getElementById('pt').classList.toggle('on',l==='pt');try{localStorage.setItem('aggLang',l)}catch(e){}}
+try{var s=localStorage.getItem('aggLang');if(s)setLang(s)}catch(e){}
+</script>
+</body></html>
